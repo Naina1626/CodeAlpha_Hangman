@@ -1,2 +1,14 @@
 # CodeAlpha_Hangman
-TASK 1: Hangman Game Goal: Create a simple text-based Hangman game where the player guesses a word one letter at a time. Simplified Scope: Use a small list of 5 predefined words (no need to use a file or API).Limit incorrect guesses to 6.Basic console input/output no graphics or audio. Key Concepts Used: random, while loop, if-else, strings, lists.
+CodeAlpha Internship Task 1 - Hangman Game
+# overview
+This project is a simple text-based Hangman game developed as part of the **CodeAlpha Python Internship**.
+
+# Features
+5 predefined words (randomly chosen).
+Player guesses letters one by one.
+Maximum of 6 wrong attempts allowed.
+Displays guessed letters and remaining attempts.
+
+# Technologies Used
+Python 3
+Concepts: `random`, `while loop`, `if-else`, strings, lists.
